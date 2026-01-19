@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { HardHat, Facebook, Instagram, Linkedin, Shield } from 'lucide-react';
+import { Facebook, Instagram, Linkedin, Shield } from 'lucide-react';
 
 const Footer: React.FC = () => {
   return (
@@ -8,16 +8,20 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="space-y-6">
-            <div className="flex items-center gap-2">
-              <div className="bg-strongBlue p-1.5 rounded-brand">
-                <HardHat className="text-white w-6 h-6" />
+            <div className="flex items-center gap-3">
+              <div className="h-10 w-10 overflow-hidden rounded-brand bg-iceGray p-1">
+                <img 
+                  src="logo.jpeg" 
+                  alt="Logo Rodapé" 
+                  className="w-full h-full object-contain"
+                />
               </div>
-              <span className="text-2xl font-bold font-montserrat tracking-tight text-strongBlue">
+              <span className="text-xl font-bold font-montserrat tracking-tight text-strongBlue">
                 CONSTRU<span className="text-primaryBlue">BAHIA</span>
               </span>
             </div>
             <p className="text-bodyText text-sm leading-relaxed">
-              Referência em engenharia e reformas em Salvador. Qualidade técnica, compromisso com prazos e transparência total com o cliente.
+              Referência em engenharia e reformas em Salvador. Qualidade técnica, compromisso com prazos e transparência total com o cliente sob direção de Ericson Oliveira.
             </p>
             <div className="flex gap-4">
               <a href="#" className="text-strongBlue hover:text-primaryBlue transition-colors"><Instagram size={20} /></a>
@@ -40,7 +44,7 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="text-strongBlue text-lg font-bold mb-6">Serviços</h4>
             <ul className="space-y-4 text-bodyText text-sm">
-              <li>Construção do Zero</li>
+              <li>Construção de Alto Padrão</li>
               <li>Gerenciamento de Obras</li>
               <li>Reforma Residencial</li>
               <li>Manutenção de Condomínios</li>

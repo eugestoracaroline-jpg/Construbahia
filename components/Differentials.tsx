@@ -50,8 +50,9 @@ const Differentials: React.FC = () => {
           <div className="lg:w-1/2 relative">
             <div className="rounded-brand overflow-hidden shadow-2xl transition-all duration-500 hover:shadow-primaryBlue/20">
               <img
-                src="https://images.unsplash.com/photo-1541976591-fe45c48e575a?auto=format&fit=crop&q=80&w=800"
-                alt="Engenheiro Ericson Oliveira em inspeção técnica de obra em Salvador"
+                // Otimizado: w=800 e q=75 para imagem de destaque da seção
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=75&w=800"
+                alt="Fachada moderna executada pela Construbahia em Salvador"
                 className="w-full h-auto object-cover grayscale-[0.1] hover:grayscale-0 transition-all duration-700"
                 loading="lazy"
                 decoding="async"

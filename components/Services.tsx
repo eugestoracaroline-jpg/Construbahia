@@ -7,25 +7,26 @@ const services = [
     title: 'Construção e Reforma',
     description: 'Soluções "chave na mão". Executamos sua obra do alicerce ao acabamento fino com gestão total de materiais e pessoal.',
     icon: <Building2 className="w-8 h-8" />,
-    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=1200'
+    // Otimizado: w=600 e q=70 para balanço entre nitidez e velocidade de carregamento
+    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=70&w=600'
   },
   {
     title: 'Gerenciamento de Obras',
     description: 'Foco em economia e prazo. Fiscalizamos cada etapa para garantir que o projeto seja seguido à risca e sem desperdícios.',
     icon: <ClipboardList className="w-8 h-8" />,
-    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=800'
+    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=70&w=600'
   },
   {
     title: 'Projetos de Engenharia',
     description: 'Elaboração de projetos estruturais, elétricos e hidrossanitários otimizados para máxima eficiência e segurança.',
     icon: <PenTool className="w-8 h-8" />,
-    image: 'https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=800'
+    image: 'https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=70&w=600'
   },
   {
     title: 'Impermeabilização',
     description: 'Técnicas avançadas para solucionar infiltrações em lajes, reservatórios e áreas úmidas com garantia técnica estendida.',
     icon: <ShieldCheck className="w-8 h-8" />,
-    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1200'
+    image: 'https://images.unsplash.com/photo-1517646273441-2a13914878a8?auto=format&fit=crop&q=70&w=600'
   }
 ];
 

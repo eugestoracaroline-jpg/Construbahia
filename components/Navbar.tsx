@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { Menu, X, HardHat } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,16 +24,25 @@ const Navbar: React.FC = () => {
   ];
 
   return (
-    <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white shadow-md py-3' : 'bg-transparent py-5'}`}>
+    <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white shadow-md py-2' : 'bg-transparent py-4'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
-          <div className="flex items-center gap-2">
-            <div className="bg-strongBlue p-1.5 rounded-brand">
-              <HardHat className="text-white w-6 h-6" />
+          <div className="flex items-center gap-3">
+            <div className="relative h-12 w-12 sm:h-14 sm:w-14 overflow-hidden rounded-brand bg-white p-1 shadow-sm">
+              <img 
+                src="logo.jpeg" 
+                alt="Construbahia Logo" 
+                className="w-full h-full object-contain"
+              />
             </div>
-            <span className={`text-xl font-bold font-montserrat tracking-tight ${scrolled ? 'text-strongBlue' : 'text-white'}`}>
-              CONSTRU<span className={scrolled ? 'text-primaryBlue' : 'text-white/80'}>BAHIA</span>
-            </span>
+            <div className="flex flex-col">
+              <span className={`text-xl font-bold font-montserrat tracking-tight leading-none ${scrolled ? 'text-strongBlue' : 'text-white'}`}>
+                CONSTRU<span className={scrolled ? 'text-primaryBlue' : 'text-white/90'}>BAHIA</span>
+              </span>
+              <span className={`text-[9px] font-bold uppercase tracking-[0.2em] mt-1 ${scrolled ? 'text-gray-400' : 'text-white/60'}`}>
+                Engenharia & Reformas
+              </span>
+            </div>
           </div>
 
           <div className="hidden md:flex items-center space-x-8">

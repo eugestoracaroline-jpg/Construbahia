@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { CheckCircle2 } from 'lucide-react';
+import { CheckCircle2, MapPin } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
@@ -17,16 +17,16 @@ const Hero: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
         <div className="lg:w-2/3">
           <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 mb-6">
-            <CheckCircle2 className="text-primaryBlue w-4 h-4" />
-            <span className="text-white text-xs font-bold uppercase tracking-wider">Engenharia de Excelência em Salvador</span>
+            <MapPin className="text-primaryBlue w-4 h-4" />
+            <span className="text-white text-xs font-bold uppercase tracking-wider">Atendemos Salvador e Região Metropolitana</span>
           </div>
           
           <h1 className="text-4xl md:text-6xl font-montserrat text-white leading-tight mb-6">
-            Engenharia de Confiança para <span className="text-primaryBlue">Obras que Duram.</span>
+            Líder em Reformas e Construção com <span className="text-primaryBlue">150+ Obras Entregues.</span>
           </h1>
           
           <p className="text-lg md:text-xl text-gray-200 font-openSans mb-10 max-w-2xl leading-relaxed">
-            Do projeto ao acabamento, entregamos sua obra com transparência, prazo e qualidade técnica em Salvador e região.
+            Engenharia de alta performance em Salvador e RMS. Projetos residenciais e comerciais entregues com rigor técnico, transparência total e garantia de 5 anos.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
@@ -40,7 +40,7 @@ const Hero: React.FC = () => {
               href="#portfolio"
               className="bg-transparent text-white border-2 border-white/50 px-8 py-4 rounded-brand font-bold text-lg hover:bg-white hover:text-strongBlue transition-all flex items-center justify-center"
             >
-              Ver Portfólio
+              Conhecer Nossas Obras
             </a>
           </div>
         </div>
